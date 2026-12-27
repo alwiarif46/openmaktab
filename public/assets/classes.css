@@ -207,3 +207,7 @@
 .budget-table tbody th { width: auto; font-weight: 500; }
 .budget-table td, .budget-table thead th:last-child { text-align: end; }
 .budget-table tfoot > tr > * { border-block-start: 2px solid var(--maroon); font-weight: 700; }
+
+.email-form { display: block; width: 100%; max-width: 540px; height: 700px; margin-block: 20px 12px; border: 0; }
+.course-outline li p { color: var(--muted); font-size: .96rem; }
+@media (max-width: 500px) { .email-form { height: 920px; } }

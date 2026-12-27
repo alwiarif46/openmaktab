@@ -7,7 +7,7 @@ const navigation = {
     groups: [
       ['Learn', ['Free lessons', 'Live classes', 'Class timetable', 'Syllabus']],
       ['Open Maktab', ['About us', 'Who runs Open Maktab', 'What is a maktab?', 'Child safety', 'Parent FAQ', 'Parent blog']],
-      ['Get involved', ['Teach with us', 'Why classes are free', 'Support free classes', 'Contact us']]
+      ['Get involved', ['Teach with us', 'Why classes are free', 'Support free classes', 'Get email updates', 'Contact us']]
     ],
     policies: ['Privacy', 'Terms']
   },
@@ -17,7 +17,7 @@ const navigation = {
     groups: [
       ['سیکھیں', ['مفت اسباق', 'براہِ راست کلاسیں', 'کلاسوں کا شیڈول', 'نصاب']],
       ['اوپن مکتب', ['ہمارا تعارف', 'اوپن مکتب کون چلاتا ہے؟', 'مکتب کیا ہے؟', 'بچوں کی حفاظت', 'والدین کے سوالات', 'والدین کا بلاگ']],
-      ['حصہ لیں', ['ہمارے ساتھ پڑھائیں', 'کلاسیں مفت کیوں ہیں؟', 'مفت کلاسوں کی مدد کریں', 'رابطہ کریں']]
+      ['حصہ لیں', ['ہمارے ساتھ پڑھائیں', 'کلاسیں مفت کیوں ہیں؟', 'مفت کلاسوں کی مدد کریں', 'ای میل پر خبریں حاصل کریں', 'رابطہ کریں']]
     ],
     policies: ['رازداری', 'شرائط']
   },
@@ -27,7 +27,7 @@ const navigation = {
     groups: [
       ['सीखें', ['मुफ़्त पाठ', 'लाइव कक्षाएँ', 'कक्षा का समय', 'पाठ्यक्रम']],
       ['ओपन मकतब', ['हमारे बारे में', 'ओपन मकतब कौन चलाता है?', 'मकतब क्या है?', 'बच्चों की सुरक्षा', 'माता-पिता के सवाल', 'माता-पिता का ब्लॉग']],
-      ['साथ जुड़ें', ['हमारे साथ पढ़ाएँ', 'कक्षाएँ मुफ़्त क्यों हैं?', 'मुफ़्त कक्षाओं में मदद करें', 'संपर्क करें']]
+      ['साथ जुड़ें', ['हमारे साथ पढ़ाएँ', 'कक्षाएँ मुफ़्त क्यों हैं?', 'मुफ़्त कक्षाओं में मदद करें', 'ईमेल पर ख़बरें पाएँ', 'संपर्क करें']]
     ],
     policies: ['गोपनीयता', 'शर्तें']
   },
@@ -46,7 +46,7 @@ const navigation = {
 const paths = [
   ['/learn/', '/classes/', '/timetable/', '/syllabus/'],
   ['/about/', '/about/who-runs-open-maktab/', '/what-is-a-maktab/', '/child-safety/', '/faq/', '/blog/'],
-  ['/teach/', '/why-free/', '/donate/', '/contact/']
+  ['/teach/', '/why-free/', '/donate/', '/email-updates/', '/contact/']
 ];
 const germanPaths = [
   ['/de/#unterricht', '/de/#guide', '/de/#anmelden'],
