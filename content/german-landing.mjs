@@ -46,7 +46,7 @@ export function germanLanding(origin, guide, structuredData, shareTags, escape) 
           <a class="button" href="#anmelden">Platz anfragen</a>
           <a class="text-link" href="#guide">So läuft der Unterricht ab</a>
         </div>
-        <p class="course-launch">Geplanter Start am 15. Januar 2027 mit bis zu 100 Plätzen insgesamt.</p>
+        <p class="course-launch">Der Unterricht beginnt, sobald die Mittel dafür vorhanden sind, mit zunächst bis zu 100 Plätzen insgesamt.</p>
       </div>
       <section class="course-outline" aria-labelledby="vor-dem-start">
         <h2 id="vor-dem-start">Vor dem Start</h2>

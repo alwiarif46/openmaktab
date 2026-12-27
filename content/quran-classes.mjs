@@ -4,7 +4,7 @@ export const quranClasses = {
     description: 'Free live online Quran classes for children ages 4–16. Start with Noorani Qaida or progress to Quran reading, tajweed and memorising short surahs.',
     heading: 'Free online Quran classes for kids',
     intro: 'Children ages 4–16 read and practise with a teacher in live online sessions. Begin with Arabic letters or build on existing reading and tajweed skills.',
-    launch: 'Classes are scheduled to begin on 15 January 2027, with up to 100 places at launch.',
+    launch: 'Classes will open when we have the funds to run them, with up to 100 places at first.',
     outline: 'Quran reading levels',
     stages: [
       ['Noorani Qaida', 'Read letters, vowels and joined forms.'],
@@ -20,7 +20,7 @@ export const quranClasses = {
     description: '۴ سے ۱۶ سال کے بچوں کے لیے مفت آن لائن قرآن کلاسیں۔ نورانی قاعدے سے آغاز کریں یا قرآن خوانی، تجوید اور چھوٹی سورتیں یاد کرنے کی مشق کریں۔',
     heading: 'بچوں کے لیے مفت آن لائن قرآن کلاسیں',
     intro: '۴ سے ۱۶ سال کے بچے براہِ راست آن لائن کلاس میں استاد کے ساتھ پڑھتے اور مشق کرتے ہیں۔ عربی حروف سے آغاز کریں یا قرآن خوانی اور تجوید میں آگے بڑھیں۔',
-    launch: 'کلاسیں ۱۵ جنوری ۲۰۲۷ سے شروع کرنے کا منصوبہ ہے۔ ابتدا میں زیادہ سے زیادہ ۱۰۰ جگہیں ہیں۔',
+    launch: 'کلاسیں اس وقت شروع ہوں گی جب انہیں چلانے کے لیے رقم موجود ہوگی۔ آغاز میں زیادہ سے زیادہ ۱۰۰ جگہیں ہوں گی۔',
     outline: 'قرآن خوانی کی سطحیں',
     stages: [
       ['نورانی قاعدہ', 'حروف، حرکات اور حروف کی جڑی ہوئی شکلیں پڑھیں۔'],
@@ -36,7 +36,7 @@ export const quranClasses = {
     description: '4 से 16 साल के बच्चों के लिए मुफ़्त लाइव क़ुरआन कक्षाएँ। नूरानी क़ायदे से शुरू करें या क़ुरआन पढ़ने, तजवीद और छोटी सूरतें याद करने का अभ्यास करें।',
     heading: 'बच्चों के लिए मुफ़्त ऑनलाइन क़ुरआन कक्षाएँ',
     intro: '4 से 16 साल के बच्चे लाइव ऑनलाइन कक्षा में शिक्षक के साथ पढ़ते और अभ्यास करते हैं। अरबी अक्षरों से शुरुआत करें या क़ुरआन पढ़ने और तजवीद में आगे बढ़ें।',
-    launch: 'कक्षाएँ 15 जनवरी 2027 से शुरू करने की योजना है। शुरुआत में अधिकतम 100 जगहें हैं।',
+    launch: 'कक्षाएँ तब शुरू होंगी जब उन्हें चलाने के लिए पैसा होगा। शुरुआत में अधिकतम 100 जगहें होंगी।',
     outline: 'क़ुरआन पढ़ने के स्तर',
     stages: [
       ['नूरानी क़ायदा', 'अक्षर, स्वर और जुड़े हुए रूप पढ़ें।'],
