@@ -22,7 +22,7 @@ const organization = {
   alternateName: ['اوپن مکتب', 'ओपन मकतब'],
   email: 'info@openmaktab.com',
   image: origin + shareImage,
-  description: 'Free live online Quran and Islamic studies classes for children ages 4 to 16. Classes are scheduled to start on 15 January 2027.'
+  description: 'Free live online Quran and Islamic studies classes for children ages 4 to 16. Classes will open when there are funds to run them.'
 };
 
 // Google reads the site name from WebSite data on the root home page only.

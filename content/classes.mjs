@@ -19,7 +19,7 @@ export const classIndex = {
     submit: 'Show suggested class',
     advice: 'Suggested starting point', startLanguage: 'English and Urdu groups are planned for launch.',
     waitingLanguage: 'This teaching language is planned when enough children are waiting.',
-    launch: 'Classes are scheduled to start on 15 January 2027, with up to 100 places at launch.',
+    launch: 'Classes will open when we have the funds to run them, with up to 100 places at first.',
     tracks: [
       ['noorani-qaida', 'Noorani Qaida', 'Recognise Arabic letters, read short vowels and build up to joining letters and reading words.'],
       ['quran', 'Quran and tajweed', 'Read the Quran aloud with a teacher, practise pronunciation and build confidence one passage at a time.'],
@@ -41,7 +41,7 @@ export const classIndex = {
     submit: 'موزوں کلاس دیکھیں',
     advice: 'آغاز کے لیے تجویز', startLanguage: 'آغاز میں انگریزی اور اردو گروپوں کا منصوبہ ہے۔',
     waitingLanguage: 'اس زبان کا گروپ کافی بچوں کے انتظار میں ہونے پر شروع ہوگا۔',
-    launch: 'کلاسیں ۱۵ جنوری ۲۰۲۷ کو شروع کرنے کا منصوبہ ہے۔ آغاز میں زیادہ سے زیادہ ۱۰۰ جگہیں ہیں۔',
+    launch: 'کلاسیں اس وقت شروع ہوں گی جب انہیں چلانے کے لیے رقم موجود ہوگی۔ آغاز میں زیادہ سے زیادہ ۱۰۰ جگہیں ہوں گی۔',
     tracks: [
       ['noorani-qaida', 'نورانی قاعدہ', 'عربی حروف پہچانیں، حرکات پڑھیں اور حروف جوڑ کر الفاظ پڑھنے کی مشق کریں۔'],
       ['quran', 'قرآن اور تجوید', 'استاد کے ساتھ قرآن پڑھیں، تلفظ کی مشق کریں اور قدم بہ قدم اعتماد بڑھائیں۔'],
@@ -63,7 +63,7 @@ export const classIndex = {
     submit: 'सुझाई गई कक्षा देखें',
     advice: 'शुरुआत के लिए सुझाव', startLanguage: 'अंग्रेज़ी और उर्दू समूह शुरुआत में खोलने की योजना है।',
     waitingLanguage: 'इस भाषा का समूह पर्याप्त बच्चों के इंतज़ार में होने पर शुरू होगा।',
-    launch: 'कक्षाएँ 15 जनवरी 2027 को शुरू करने की योजना है। शुरुआत में अधिकतम 100 जगहें हैं।',
+    launch: 'कक्षाएँ तब शुरू होंगी जब उन्हें चलाने के लिए पैसा होगा। शुरुआत में अधिकतम 100 जगहें होंगी।',
     tracks: [
       ['noorani-qaida', 'नूरानी क़ायदा', 'अरबी अक्षर पहचानें, उनके स्वर पढ़ें और अक्षर जोड़कर शब्द पढ़ने की ओर बढ़ें।'],
       ['quran', 'क़ुरआन और तजवीद', 'शिक्षक के साथ क़ुरआन पढ़ें, उच्चारण का अभ्यास करें और हर पाठ के साथ आत्मविश्वास बढ़ाएँ।'],

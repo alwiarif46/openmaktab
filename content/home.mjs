@@ -9,7 +9,7 @@ export const pages = {
     join: 'Join a free class', browse: 'Browse free lessons', how: 'How it works', safety: 'Child safety',
     resources: 'Find a free lesson', contents: 'On this page', questions: 'Common questions',
     nonprofit: 'A US nonprofit',
-    launch: 'Classes are scheduled to start on 15 January 2027. Places are limited to 100 children at launch.',
+    launch: 'Classes will open when we have the funds to run them, with up to 100 places at first.',
     cards: [
       { label: 'Quran reading', title: 'Noorani Qaida', description: 'Begin with Arabic letters and their sounds, then practise joining letters and reading short words.' },
       { label: 'Prayer', title: 'Wudu steps', description: 'Learn the order of wudu and practise it together in preparation for salah.' },
@@ -56,7 +56,7 @@ export const pages = {
     join: 'مفت کلاس میں شامل ہوں', browse: 'مفت اسباق دیکھیں', how: 'طریقۂ کار', safety: 'بچوں کی حفاظت',
     resources: 'مفت سبق منتخب کریں', contents: 'اس صفحے پر', questions: 'عام سوالات',
     nonprofit: 'امریکہ کی غیر منافع بخش تنظیم',
-    launch: 'کلاسیں ۱۵ جنوری ۲۰۲۷ کو شروع ہونے کا منصوبہ ہے۔ آغاز میں زیادہ سے زیادہ ۱۰۰ بچوں کے لیے جگہ ہے۔',
+    launch: 'کلاسیں اس وقت شروع ہوں گی جب انہیں چلانے کے لیے رقم موجود ہوگی۔ آغاز میں زیادہ سے زیادہ ۱۰۰ جگہیں ہوں گی۔',
     cards: [
       { label: 'قرآن پڑھنا', title: 'نورانی قاعدہ', description: 'عربی حروف اور ان کی آوازوں سے آغاز کریں، پھر حروف جوڑنے اور چھوٹے الفاظ پڑھنے کی مشق کریں۔' },
       { label: 'نماز', title: 'وضو کا طریقہ', description: 'وضو کے مراحل ترتیب سے سیکھیں اور نماز کی تیاری کے لیے ساتھ مل کر مشق کریں۔' },
@@ -103,7 +103,7 @@ export const pages = {
     join: 'मुफ़्त कक्षा में जुड़ें', browse: 'मुफ़्त पाठ देखें', how: 'कैसे चलता है', safety: 'बच्चों की सुरक्षा',
     resources: 'एक मुफ़्त पाठ चुनें', contents: 'इस पृष्ठ पर', questions: 'आम सवाल',
     nonprofit: 'अमेरिका की गैर-लाभकारी संस्था',
-    launch: 'कक्षाएँ 15 जनवरी 2027 से शुरू करने की योजना है। शुरुआत में अधिकतम 100 बच्चों के लिए जगह है।',
+    launch: 'कक्षाएँ तब शुरू होंगी जब उन्हें चलाने के लिए पैसा होगा। शुरुआत में अधिकतम 100 जगहें होंगी।',
     cards: [
       { label: 'क़ुरआन पढ़ना', title: 'नूरानी क़ायदा', description: 'अरबी अक्षरों और उनकी आवाज़ों से शुरू करें। फिर अक्षर जोड़कर छोटे शब्द पढ़ने का अभ्यास करें।' },
       { label: 'नमाज़', title: 'वुज़ू का तरीका', description: 'वुज़ू के चरण क्रम से सीखें और नमाज़ की तैयारी के लिए साथ मिलकर अभ्यास करें।' },
