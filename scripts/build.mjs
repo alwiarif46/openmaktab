@@ -56,6 +56,7 @@ import { placementPage } from '../content/placement.mjs';
 import { waitingListPage } from '../content/waiting-list.mjs';
 import { howItWorks } from '../content/how-it-works.mjs';
 import { whyFree } from '../content/why-free.mjs';
+import { whoRunsPage } from '../content/who-runs.mjs';
 import { childSafety } from '../content/child-safety.mjs';
 import { contact } from '../content/contact.mjs';
 import { privacy } from '../content/privacy.mjs';
@@ -156,7 +157,7 @@ function page(language, path, copy, body, names) {
   ${fontTags}
   <link rel="stylesheet" href="/assets/site.css">
   <link rel="stylesheet" href="/assets/editorial.css">
-  ${(path.startsWith('/classes/') || path.startsWith('/donate/') || path.startsWith('/learn/') || path.startsWith('/quizzes/') || ['/timetable/', '/teachers/', '/teach/', '/about/', '/refunds/', '/learn/', '/blog/'].includes(path)) ? '<link rel="stylesheet" href="/assets/classes.css">' : ''}
+  ${(path.startsWith('/classes/') || path.startsWith('/donate/') || path.startsWith('/learn/') || path.startsWith('/quizzes/') || ['/timetable/', '/teachers/', '/teach/', '/about/', '/about/who-runs-open-maktab/', '/refunds/', '/learn/', '/blog/'].includes(path)) ? '<link rel="stylesheet" href="/assets/classes.css">' : ''}
   ${path.startsWith('/quizzes/') ? '<link rel="stylesheet" href="/assets/quiz.css">' : ''}
   ${path === '/syllabus/' ? '<link rel="stylesheet" href="/assets/syllabus.css">' : ''}
   ${copy.notFound ? '' : `<script type="application/ld+json">${structuredData(path, origin + pathFor(language, path), breadcrumbTrail(path, names, (route) => origin + pathFor(language, route)), copy.title, language)}</script>`}
@@ -208,6 +209,7 @@ for (const [language, copy] of Object.entries(pages)) {
     ['/teach/', ...teachPage(language, pathFor, escape)],
     ['/teach/apply/', ...teacherApplicationPage(language, escape)],
     ['/about/', ...aboutPage(language, pathFor, escape)],
+    ['/about/who-runs-open-maktab/', ...whoRunsPage(language, pathFor, escape)],
     ['/what-is-a-maktab/', ...maktabPage(language, pathFor, escape)],
     ['/faq/', ...faqPage(language, pathFor, escape)],
     ['/donate/', ...donatePage(language, pathFor, escape)],
